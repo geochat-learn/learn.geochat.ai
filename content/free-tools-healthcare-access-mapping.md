@@ -3,22 +3,25 @@ title: "Free Tools for Mapping Healthcare Access Gaps (2026)"
 description: "Free tools to map healthcare access gaps for a CHNA: HRSA HPSA Find, CDC PLACES, SparkMap, County Health Rankings, AccessMod and more, compared."
 slug: free-tools-healthcare-access-mapping
 type: roundup
-updated: 2026-11-17
+updated: 2026-12-07
 faq:
   - q: "What free tool shows whether my county or address is in a Health Professional Shortage Area?"
-    a: "HRSA's HPSA Find on data.hrsa.gov searches primary care, dental and mental health HPSAs by location or HPSA ID. HRSA's Find Shortage Area by Address tool checks a single address, and its batch tool checks up to 200 addresses at once."
+    a: "HRSA's HPSA Find on data.hrsa.gov searches primary care, dental and mental health HPSAs by location or HPSA ID. HRSA's Find Shortage Area by Address tool checks a single address. Its Batch Processing tool checks a CSV list of addresses and needs a token. Check its page for the current address cap."
   - q: "Is SparkMap free for a community health needs assessment?"
     a: "Partly. A free SparkMap account gives basic Map Room and Community Needs Assessment features, with single-county reports exported as PDF. Multi-county, custom-area and ZIP-level reports need a paid plan; plans started at $179 per year as of November 2026."
   - q: "Where can I get free census tract-level chronic disease estimates?"
     a: "CDC PLACES publishes model-based estimates for 40 health measures at the county, place, census tract and ZIP Code Tabulation Area levels. Its interactive map shows tract and ZCTA data when you zoom in."
   - q: "Will County Health Rankings & Roadmaps data still be available after 2026?"
-    a: "Its Robert Wood Johnson Foundation funding ends in December 2026, and there is no 2026 annual data release. On October 20, 2026, the University of Wisconsin Population Health Institute announced new multi-year funding. It said county-level data for every county will remain available and continue to be updated. It also said the new funding will not extend CHR&R as it exists today."
+    a: "County-level data will continue, but CHR&R will change. On October 20, 2026, UWPHI said county data will remain available and continue to be updated. It also said new funding will not extend CHR&R as it exists today. For census tract estimates, use CDC PLACES."
   - q: "Is there a free tool that calculates travel time to health facilities?"
-    a: "WHO's AccessMod is free, open-source software that models travel time to the nearest facility by walking, bicycling or motorized transport. You supply your own land cover raster and facility locations, and set travel speeds per land cover class."
+    a: "WHO's AccessMod is open-source software that models travel time to the nearest facility by walking, bicycling or motorized transport. WHO lists no fee for it. You supply your own land cover raster and facility locations, and set travel speeds per land cover class."
 sources:
   - title: "HRSA Data Warehouse: Health Workforce Shortage Areas"
     url: "https://data.hrsa.gov/topics/health-workforce/shortage-areas"
-    accessed: 2026-11-02
+    accessed: 2026-12-07
+  - title: "HRSA Data Warehouse: Shortage Areas Batch Processing"
+    url: "https://data.hrsa.gov/topics/health-workforce/shortage-areas/batch-processing"
+    accessed: 2026-12-07
   - title: "HRSA Data Warehouse: HPSA Find"
     url: "https://data.hrsa.gov/topics/health-workforce/shortage-areas/hpsa-find"
     accessed: 2026-11-02
@@ -30,16 +33,13 @@ sources:
     accessed: 2026-11-02
   - title: "HRSA: Health Center Program GeoCare Navigator User Guide (formerly UDS Mapper)"
     url: "https://data.hrsa.gov/DataDownload/GeoCareNavigator/HCP-GeoCareNavigator-User-Guide.pdf"
-    accessed: 2026-11-03
+    accessed: 2026-12-07
   - title: "HRSA: GeoCare Navigator About the Data (Version 3.0, 2026)"
     url: "https://data.hrsa.gov/DataDownload/GeoCareNavigator/AboutTheData.pdf"
     accessed: 2026-11-03
-  - title: "HRSA: Service Area Competition Frequently Asked Questions"
-    url: "https://bphc.hrsa.gov/funding/funding-opportunities/service-area-competition/faq"
-    accessed: 2026-11-03
   - title: "CDC PLACES: About PLACES"
     url: "https://www.cdc.gov/places/about/index.html"
-    accessed: 2026-11-02
+    accessed: 2026-12-07
   - title: "CDC PLACES: Current Release Notes"
     url: "https://www.cdc.gov/places/current-release-notes/index.html"
     accessed: 2026-11-02
@@ -51,13 +51,13 @@ sources:
     accessed: 2026-11-02
   - title: "SparkMap home page (CARES, University of Missouri)"
     url: "https://sparkmap.org/"
-    accessed: 2026-11-02
+    accessed: 2026-12-07
   - title: "SparkMap Pricing and FAQ"
     url: "https://sparkmap.org/pricing/"
-    accessed: 2026-11-02
+    accessed: 2026-12-07
   - title: "CARES HQ (University of Missouri Extension)"
     url: "https://careshq.org/"
-    accessed: 2026-11-02
+    accessed: 2026-12-07
   - title: "Community Commons: An Introduction to Community Health Needs Assessment (redirect target of chna.org)"
     url: "https://www.communitycommons.org/collections/An-Introduction-to-Community-Health-Needs-Assessment-CHNA"
     accessed: 2026-11-02
@@ -81,7 +81,7 @@ sources:
     accessed: 2026-11-02
   - title: "North Carolina Data Portal"
     url: "https://ncdataportal.org/"
-    accessed: 2026-11-02
+    accessed: 2026-12-07
   - title: "North Carolina Data Portal: About"
     url: "https://ncdataportal.org/about/"
     accessed: 2026-11-02
@@ -90,10 +90,7 @@ sources:
     accessed: 2026-11-02
   - title: "WHO: AccessMod, geographic access to health care"
     url: "https://www.who.int/tools/accessmod-geographic-access-to-health-care"
-    accessed: 2026-11-02
-  - title: "AccessMod 5 (accessmod.org)"
-    url: "https://www.accessmod.org/"
-    accessed: 2026-11-02
+    accessed: 2026-12-07
   - title: "AccessMod 5 user manual: Analysis 1 - Accessibility"
     url: "https://accessmod.atlassian.net/wiki/spaces/EN/pages/4325559/5.5.3.+Analysis+1+-+Accessibility"
     accessed: 2026-11-02
@@ -103,12 +100,15 @@ sources:
   - title: "PolicyMap Pricing"
     url: "https://www.policymap.com/pricing"
     accessed: 2026-11-02
+  - title: "PolicyMap Data"
+    url: "https://www.policymap.com/data"
+    accessed: 2026-12-07
   - title: "PolicyMap for Community Health"
     url: "https://www.policymap.com/industries/community-health"
     accessed: 2026-11-02
   - title: "Maptitude healthcare data mapping (Caliper)"
     url: "https://caliper.com/Maptitude/solutions/healthcare-data-mapping.htm"
-    accessed: 2026-11-02
+    accessed: 2026-12-07
   - title: "AHA Community Health Improvement: Community Health Assessment Toolkit"
     url: "https://www.healthycommunities.org/resources/community-health-assessment-toolkit"
     accessed: 2026-11-02
@@ -117,7 +117,7 @@ sources:
     accessed: 2026-11-02
 ---
 
-The main free tools for mapping healthcare access gaps in a CHNA are HRSA's HPSA Find, CDC PLACES, SparkMap and County Health Rankings. The AMA Health Workforce Mapper, WHO AccessMod and GeoChat AI add workforce, travel-time and supply-demand views.
+The main free tools for mapping healthcare access gaps in a CHNA are HRSA's HPSA Find, CDC PLACES, SparkMap and County Health Rankings. The AMA Health Workforce Mapper and WHO AccessMod add workforce and travel-time views. GeoChat AI, which has a free plan, adds supply-demand views.
 
 Each entry below lists what the tool maps, its smallest geography, its cost as of November 2026, and one limitation. GeoChat AI publishes this page and appears here as one option among nine.
 
@@ -132,8 +132,8 @@ Each entry below lists what the tool maps, its smallest geography, its cost as o
 | County Health Rankings & Roadmaps | Health outcomes and factors | County | No fee listed; data downloadable | County benchmarking |
 | AMA Health Workforce Mapper | Physician and other workforce supply | State, county, metro (current page); ZIP and tract per [AMA (2020)](https://ama-assn.org/about/research/ama-mapping-tool-identifies-where-workforce-needs-are-greatest) | [Free; extra export for AMA members](https://www.ama-assn.org/about/research/health-workforce-mapper) | Workforce supply by specialty |
 | North Carolina Data Portal | NC indicators and map layers | ZIP, tract or drawn area ([source](https://ncdataportal.org/community-health-needs-assessment/)) | No price listed; some data needs registration | North Carolina CHAs only |
-| GeoChat AI | Supply-demand gaps, provider deserts | ZIP code drill-downs | Free tier, no credit card | Asking follow-up questions in plain language |
-| WHO AccessMod | Modeled travel time to facilities | Raster cell of your input data | [Free, open source](https://www.accessmod.org/) | Travel-time modeling with your own GIS data |
+| GeoChat AI | Supply-demand gaps, provider deserts | Census tract (also ZIP code and county) | Free plan (you bring your own OpenAI or Anthropic API key); paid plan $99/month (Nov 2026) | Asking follow-up questions in plain language |
+| WHO AccessMod | Modeled travel time to facilities | Raster cell of your input data | [Open source; no fee listed](https://www.who.int/tools/accessmod-geographic-access-to-health-care) | Travel-time modeling with your own GIS data |
 
 ## The tools
 
@@ -141,20 +141,20 @@ Each entry below lists what the tool maps, its smallest geography, its cost as o
 
 HRSA's [Health Workforce Shortage Areas page](https://data.hrsa.gov/topics/health-workforce/shortage-areas) covers geographic, population and facility HPSAs for primary care, dental health and mental health. [HPSA Find](https://data.hrsa.gov/topics/health-workforce/shortage-areas/hpsa-find) filters them by discipline, status, type, score and rural status. MUA Find searches Medically Underserved Areas and Populations ([MUA/P](/glossary/mua-mup)) by state and county.
 
-- **Smallest geography:** a single address. [Find Shortage Area by Address](https://data.hrsa.gov/topics/health-workforce/shortage-areas) checks one address; the batch tool checks up to 200.
-- **Cost:** no fee is mentioned. HRSA says it gives the public ["extensive and easy-to-access data,"](https://data.hrsa.gov/topics/health-workforce/shortage-areas) with downloads in XLSX, CSV and SHP.
+- **Smallest geography:** a single address. [Find Shortage Area by Address](https://data.hrsa.gov/topics/health-workforce/shortage-areas) checks one address. The [Batch Processing tool](https://data.hrsa.gov/topics/health-workforce/shortage-areas/batch-processing) checks a CSV list of addresses and needs a token, sent through an emailed activation link. On December 7, 2026, its page listed a cap of 200 addresses; check it for the current cap.
+- **Cost:** no fee is mentioned on the [shortage areas page](https://data.hrsa.gov/topics/health-workforce/shortage-areas).
 - **Best for:** confirming [HPSA](/glossary/hpsa) status for grant applications and CHNA narratives.
-- **Other map tools:** HRSA's [featured tools](https://data.hrsa.gov/about/get-started) also list Build Your Own Map, High Need Mapping Tool, Unmet Need Score Map Tool and GeoCare Navigator.
+- **Other map tools:** HRSA's [get-started page](https://data.hrsa.gov/about/get-started) lists Build Your Own Map among its featured tools. Its grant FAQ also points to the Unmet Need Score Map tool and the GeoCare Navigator.
 - **Limitation:** the [Build Your Own Map page](https://data.hrsa.gov/tools/build-your-own-map/) says it "is best suited for individuals without visual impairment." The page recommends HRSA's Data Portal for selecting datasets and building custom views.
 
 ### UDS Mapper (now HRSA GeoCare Navigator)
 
-UDS Mapper was HRSA's health center mapping tool until HRSA [replaced it in March 2024](https://bphc.hrsa.gov/funding/funding-opportunities/service-area-competition/faq) with the Health Center Program GeoCare Navigator. The Navigator [includes the same datasets](https://data.hrsa.gov/DataDownload/GeoCareNavigator/HCP-GeoCareNavigator-User-Guide.pdf) and maps health center service areas from UDS patient origin data. Its [data guide](https://data.hrsa.gov/DataDownload/GeoCareNavigator/AboutTheData.pdf) defines penetration, "not served" and dominant health center fields for each ZCTA.
+UDS Mapper was HRSA's health center mapping tool until HRSA [retired it on March 26, 2024](https://data.hrsa.gov/DataDownload/GeoCareNavigator/HCP-GeoCareNavigator-User-Guide.pdf). Its replacement is the Health Center Program GeoCare Navigator. The Navigator [includes the same datasets](https://data.hrsa.gov/DataDownload/GeoCareNavigator/HCP-GeoCareNavigator-User-Guide.pdf) and maps health center service areas from UDS patient origin data. Its [data guide](https://data.hrsa.gov/DataDownload/GeoCareNavigator/AboutTheData.pdf) defines penetration, "not served" and dominant health center fields for each ZCTA.
 
 - **Smallest geography:** ZIP Code Tabulation Area ([ZCTA](/glossary/zcta-vs-zip-code)). You build a service area by selecting ZCTAs on the map, by radius, or by pasting or uploading ZIP codes ([user guide](https://data.hrsa.gov/DataDownload/GeoCareNavigator/HCP-GeoCareNavigator-User-Guide.pdf)).
 - **Cost:** as of November 2026, no fee is listed, and the tool [does not require a login](https://data.hrsa.gov/DataDownload/GeoCareNavigator/HCP-GeoCareNavigator-User-Guide.pdf). Exports are a PDF report, a GeoJSON file and CSV tables.
-- **Data:** HRSA's Version 3.0 data guide (2026) lists [2025 UDS patient data and ACS 2020–2024 estimates](https://data.hrsa.gov/DataDownload/GeoCareNavigator/AboutTheData.pdf), with the next update planned for fall 2027.
-- **Best for:** health center service area maps for HRSA applications. SAC maps [must show](https://bphc.hrsa.gov/funding/funding-opportunities/service-area-competition/faq) proposed sites, service area ZIP codes, MUA/Ps, health centers and look-alikes, and other providers. It fits better than GeoChat AI for UDS-based penetration analysis ([comparison](/geochat-ai-vs-uds-mapper)).
+- **Data:** HRSA's Version 3.0 data guide (2026) lists [2025 UDS patient data and ACS 2020–2024 estimates](https://data.hrsa.gov/DataDownload/GeoCareNavigator/AboutTheData.pdf). The next update is planned for fall 2027.
+- **Best for:** health center service area maps for HRSA applications. It fits better than GeoChat AI for UDS-based penetration analysis ([comparison](/geochat-ai-vs-uds-mapper)). GeoChat AI is not affiliated with HRSA or the GeoCare Navigator.
 - **Limitation:** with no login, [saving work is not an option](https://data.hrsa.gov/DataDownload/GeoCareNavigator/HCP-GeoCareNavigator-User-Guide.pdf), so keep the browser tab open. The Unmet Need Score is [not included](https://data.hrsa.gov/DataDownload/GeoCareNavigator/HCP-GeoCareNavigator-User-Guide.pdf).
 
 ### CDC PLACES
@@ -171,7 +171,7 @@ UDS Mapper was HRSA's health center mapping tool until HRSA [replaced it in Marc
 
 [SparkMap](https://sparkmap.org/) is a CARES product with a Map Room and Community Needs Assessment reports. Its [pricing page](https://sparkmap.org/pricing/) lists 28,000+ ready-to-use map layers. The old chna.org address now redirects to a [Community Commons CHNA overview](https://www.communitycommons.org/collections/An-Introduction-to-Community-Health-Needs-Assessment-CHNA).
 
-- **Smallest geography:** single county on the free tier. ZIP-level reports are included in [Premium annual plans](https://sparkmap.org/pricing/); Enterprise ZIP and tract packages are priced separately.
+- **Smallest geography:** single county on the free tier. ZIP-level reports are included in [Premium annual plans](https://sparkmap.org/pricing/); Premium and Enterprise list ZIP and tract-level packages.
 - **Cost:** a free account gives "basic features" of the Map Room and needs assessment, with 100+ indicators and PDF export. Paid plans, [as of November 2026](https://sparkmap.org/pricing/):
   - Intro: $179/year or $49/quarter, 100+ indicators, multi-county reports
   - Pro: $999/year, 165+ indicators, Map Room data upload
@@ -206,7 +206,7 @@ The [NC Data Portal](https://ncdataportal.org/about/) comes from Region 4 NC Pub
 
 - **Smallest geography:** the [CHNA report tool](https://ncdataportal.org/community-health-needs-assessment/) shows county, ZIP code and census tract data, and lets you draw a custom area.
 - **Cost:** no price is listed. The report tool marks some data as available to [registered users or subscribers](https://ncdataportal.org/community-health-needs-assessment/).
-- **Best for:** NC health departments and hospitals. It supports [NC-specific regions](https://ncdataportal.org/about/) such as Medicaid, AHEC and health department regions.
+- **Best for:** NC health departments and hospitals. It supports [NC-specific regions](https://ncdataportal.org/about/) such as health department districts and AHEC regions.
 - **Limitation:** it covers North Carolina only. Teams in other states can use SparkMap, another [CARES product](https://careshq.org/).
 
 ### GeoChat AI
@@ -215,8 +215,8 @@ The [NC Data Portal](https://ncdataportal.org/about/) comes from Region 4 NC Pub
 
 - **How it works:** you ask follow-up questions in a plain-language AI chat, drill into ZIP codes and compare regions. Nonprofit organizations can request new maps, and requests shape what gets added.
 - **Data:** public, open data, including Census Bureau American Community Survey ([ACS](/glossary/acs-5-year-estimates)) population figures and the NPPES provider registry.
-- **Geography:** drill into ZIP codes and compare regions.
-- **Cost:** a [free tier](https://app.geochat.ai) with no credit card required. Paid expert services cover expert review of AI findings, primary research and community interviews, custom needs assessment reports, methodology design and stakeholder presentation support.
+- **Geography:** all 50 states, DC and Puerto Rico, at county, ZIP code (ZCTA) and census tract level ([methods](/methods)). Sources are rebuilt by hand after each new release, not refreshed automatically.
+- **Cost (as of November 2026):** the [free plan](https://app.geochat.ai), "Free: use your own API key," needs no credit card. You connect your own OpenAI or Anthropic API key and pay that provider directly. The "Use GeoChat API" plan costs $99 a month and needs no key. Paid expert services cover expert review of AI findings, primary research and community interviews, custom needs assessment reports, methodology design and stakeholder presentation support. Its custom service, Tailored Analytics, has GeoChat's team answer a client's planning question, then validate the results before delivery. Pricing is custom.
 - **Use cases:** CHNAs, personal care and home health, PACE, rural health, community health worker programs and workforce analysis.
 - **Limitation:** provider counts are NPPES registrations, not full-time clinicians. The platform is new.
 
@@ -225,18 +225,18 @@ The [NC Data Portal](https://ncdataportal.org/about/) comes from Region 4 NC Pub
 [AccessMod](https://www.who.int/tools/accessmod-geographic-access-to-health-care) is a WHO toolbox built "to assist countries to examine the geographic aspects of their health system." It models travel time to facilities, geographic coverage and referral times.
 
 - **Smallest geography:** the raster cell of your input data. The [accessibility analysis](https://accessmod.atlassian.net/wiki/spaces/EN/pages/4325559/5.5.3.+Analysis+1+-+Accessibility) outputs travel time in minutes to the nearest facility, for walking, bicycling or motorized travel.
-- **Cost:** [free and open source](https://www.accessmod.org/) under GNU GPL v3, plus a WHO terms-of-use agreement. Version 5.8 runs on Windows, Mac or Linux via VirtualBox or Docker.
+- **Cost:** no fee is listed. WHO describes [Version 5](https://www.who.int/tools/accessmod-geographic-access-to-health-care) as a "stand-alone open-source application" that runs on Windows, Mac or Linux via VirtualBox or Docker.
 - **Best for:** analysts with GIS skills who need modeled travel time to facilities (see [drive-time access](/glossary/drive-time-access)).
 - **Fit for US CHNAs:** usable if your team can prepare the inputs. You supply a land cover raster and a facility layer, with [travel speeds set per land cover class](https://accessmod.atlassian.net/wiki/spaces/EN/pages/4325559/5.5.3.+Analysis+1+-+Accessibility).
-- **Limitation:** you must prepare GIS inputs (a land cover raster, a facility layer and, for slope-adjusted speeds, an elevation model) and run it in VirtualBox or Docker. Population coverage comes from its separate [zonal statistics and geographic coverage analyses](https://www.who.int/tools/accessmod-geographic-access-to-health-care).
+- **Limitation:** you must prepare GIS inputs: a land cover raster, a facility layer and, for slope-adjusted speeds, an elevation model. It runs in VirtualBox or Docker. Population coverage comes from its separate [zonal statistics and geographic coverage analyses](https://www.who.int/tools/accessmod-geographic-access-to-health-care).
 
 ## Paid tools that appear in the same searches
 
 **PolicyMap** sells annual subscriptions for individuals, teams and enterprises at [custom prices](https://www.policymap.com/pricing), with options for academics, government and nonprofits. Its [community health page](https://www.policymap.com/industries/community-health) offers census tract and ZIP data and supports building CHNAs.
 
-PolicyMap says its catalog spans [millions of indicators from thousands of sources](https://www.policymap.com/data), licensed through one vendor, and its team hosts [weekly training sessions](https://www.policymap.com/pricing). Its pricing page does not describe a free plan as of November 2026. See [GeoChat AI vs PolicyMap](/geochat-ai-vs-policymap).
+PolicyMap says its catalog spans [millions of indicators from thousands of public and private sources](https://www.policymap.com/data). Its team hosts [weekly training sessions](https://www.policymap.com/pricing). Its pricing page does not describe a free plan as of November 2026. See [GeoChat AI vs PolicyMap](/geochat-ai-vs-policymap).
 
-**Maptitude** is GIS software priced at [US$795 on Caliper's healthcare page](https://caliper.com/Maptitude/solutions/healthcare-data-mapping.htm) as of November 2026. It builds territories by drive time or distance to look for service gaps, and offers a free trial.
+**Maptitude** is GIS software that [starts at US$795 a year, or US$1,095 for a 10-year license](https://caliper.com/Maptitude/solutions/healthcare-data-mapping.htm), as of December 2026. It builds territories by drive time or distance to look for service gaps, and offers a free trial.
 
 ## How to choose
 
@@ -244,7 +244,7 @@ Match the tool to the task.
 
 1. **Finding shortage designations:** start with [HPSA Find](https://data.hrsa.gov/topics/health-workforce/shortage-areas/hpsa-find) and MUA Find. Use the address tools to check specific clinic or service sites.
 2. **Mapping chronic disease prevalence:** use [CDC PLACES](https://www.cdc.gov/places/tools/interactive-map-tool.html) for tract and ZCTA estimates. Add [County Health Rankings](https://www.countyhealthrankings.org/health-data) for county benchmarks against the state.
-3. **Drive-time and provider access:** use AccessMod if you have GIS staff and input data. Maptitude is the paid alternative. For physician supply by specialty, use the AMA Health Workforce Mapper. For supply-demand gaps by ZIP without GIS software, try GeoChat AI.
+3. **Drive-time and provider access:** use AccessMod if you have GIS staff and input data. Maptitude is the paid alternative. For physician supply by specialty, use the AMA Health Workforce Mapper. For supply-demand gaps by ZIP without GIS software, try GeoChat AI's free plan.
 4. **Producing a CHNA report:** SparkMap's free tier gives a single-county PDF; [paid tiers](https://sparkmap.org/pricing/) add multi-county and ZIP reports. In North Carolina, the NC Data Portal aims to be the [primary secondary-data source](https://ncdataportal.org/about/) for most local health departments.
 5. **Structuring the process:** AHA's [Community Health Assessment Toolkit](https://www.healthycommunities.org/resources/community-health-assessment-toolkit) is a nine-step guide and notes that CHNA reporting is mandatory for nonprofit hospitals. Build Healthy Places Network keeps a [list of mapping tools](https://buildhealthyplaces.org/tools-resources/measure-up/mapping-tools/) for community development and health.
 
